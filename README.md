@@ -73,8 +73,8 @@ Clone the repository, then run the setup script for your system.
 
 ```bash
 sudo apt install python3 python3-venv python3-pip ffmpeg
-git clone https://github.com/<your-username>/ar-coursera-dl.git
-cd ar-coursera-dl
+git clone https://github.com/abdulrahman-241/ar-coursera
+cd ar-coursera
 chmod +x setup.sh
 ./setup.sh
 ```
